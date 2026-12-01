@@ -46,7 +46,9 @@ The production frontend is generated in `dist/`. The PHP API in `public/api/` is
 
 ## Go-live checklist
 - [ ] Client approves design, copy, photography and package details
-- [ ] All 15 product-specific ROLLER links are checked and mapped to the right CTA
+- [ ] Official Sports Barn logo asset supplied and integrated
+- [ ] Approved venue/activity photos copied into the new site's own uploads folder
+- [ ] Reconcile the remaining product-specific ROLLER URLs from the earlier content migration; this repo currently wires 10 verified product-specific destinations plus the general booking page
 - [ ] All venue and activity pages reviewed against the live source
 - [ ] CMS database and first admin account configured
 - [ ] Privacy notice, cookie requirements and form handling approved
