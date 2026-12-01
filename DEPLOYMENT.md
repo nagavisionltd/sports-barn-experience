@@ -26,7 +26,7 @@ The production frontend is generated in `dist/`. The PHP API in `public/api/` is
 4. Copy `server/config.example.php` to `sportsbarn-config.php` one directory above `public_html`. Set the database host, database name, database user and password. Set `upload_dir` to the absolute path to `public_html/uploads`.
 5. Build locally with `npm run build`. Upload the **contents** of `dist/` into `public_html/`, including hidden `.htaccess` files and the `api/` directory.
 6. Ensure `public_html/uploads/` exists and is writable by PHP. The supplied uploads `.htaccess` blocks script execution in that directory.
-7. Generate the first admin account from a trusted local PHP CLI environment: `php server/create-admin.php YOUR_USERNAME`. Copy the generated SQL into phpMyAdmin, then store the temporary password in a password manager and change it after the first login. Do not upload or leave the helper script on the public website.
+7. Generate the first admin account from a trusted local PHP CLI environment: `php server/create-admin.php YOUR_USERNAME`. Copy the generated SQL into phpMyAdmin, then store the temporary password securely in a password manager. Do not upload or leave the helper script on the public website.
 8. Enable HTTPS in cPanel and test `/api/index.php?action=session`, `/api/index.php?action=bootstrap`, admin login, content saves and image uploads.
 9. Check direct page refreshes, mobile navigation, booking links, forms and image loading on the staging domain before changing DNS or the live site.
 
