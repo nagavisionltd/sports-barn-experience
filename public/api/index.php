@@ -58,7 +58,7 @@ try {
     if ($method==='GET' && $action==='bootstrap') {
         $content=read_content();
         $gallery=db()->query('SELECT id,image_path,alt_text,sort_order FROM gallery_images WHERE is_featured=1 ORDER BY sort_order,id')->fetchAll();
-        $events=db()->query('SELECT id,title,event_date,summary,booking_url FROM site_events WHERE is_published=1 ORDER BY event_date')->fetchAll();
+        $events=$content['events'] ?? db()->query('SELECT id,title,event_date,summary,booking_url FROM site_events WHERE is_published=1 ORDER BY event_date')->fetchAll();
         respond(['content'=>$content,'gallery'=>$gallery,'events'=>$events]);
     }
     if ($method==='GET' && $action==='session') {
@@ -78,7 +78,7 @@ try {
         require_admin(); require_csrf(); $_SESSION=[]; session_regenerate_id(true); $_SESSION['csrf']=bin2hex(random_bytes(32)); respond(['authenticated'=>false]);
     }
     if ($method==='POST' && $action==='save') {
-        require_admin(); require_csrf(); $data=body(); $key=(string)($data['key'] ?? ''); $allowed=['campaign','featured_activities','page_content','site_settings'];
+        require_admin(); require_csrf(); $data=body(); $key=(string)($data['key'] ?? ''); $allowed=['campaign','featured_activities','page_content','site_settings','events'];
         if (!in_array($key,$allowed,true)) respond(['error'=>'This content area cannot be edited.'],400);
         $json=json_encode($data['value'] ?? null,JSON_UNESCAPED_SLASHES|JSON_UNESCAPED_UNICODE);
         if ($json===false || strlen($json)>2000000) respond(['error'=>'Content is invalid or too large.'],400);
