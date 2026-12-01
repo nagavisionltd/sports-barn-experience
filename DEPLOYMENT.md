@@ -28,7 +28,7 @@ The production frontend is generated in `dist/`. The PHP API in `public/api/` is
 6. Ensure `public_html/uploads/` exists and is writable by PHP. The supplied uploads `.htaccess` blocks script execution in that directory.
 7. Generate the first admin account from a trusted local PHP CLI environment: `php server/create-admin.php YOUR_USERNAME`. Copy the generated SQL into phpMyAdmin, then store the temporary password securely in a password manager. Do not upload or leave the helper script on the public website.
 8. Enable HTTPS in cPanel and test `/api/index.php?action=session`, `/api/index.php?action=bootstrap`, admin login, content saves and image uploads.
-9. Check direct page refreshes, mobile navigation, booking links, forms and image loading on the staging domain before changing DNS or the live site.
+9. Check direct page refreshes, mobile navigation, booking links, forms and image loading on the staging domain before changing DNS or the live site. Keep the current website untouched until the new build has been signed off.
 
 ## CMS configuration and security
 - The PHP API expects `sportsbarn-config.php` outside `public_html`; never put production database credentials in the repository or public folder.
