@@ -51,6 +51,25 @@ const activities = [
 ];
 
 const pageCopy: Record<string,{eyebrow:string;title:string;intro:string;image:string;sections:{title:string;body:string;items?:string[]}[];cta?:string}> = {
+  "the-big-barn": {eyebrow:"THE SPORTS BARN / THE BIG BARN",title:"90 minutes. Unlimited play. Maximum fun.",intro:"Step into The Sports Barn and experience over 25 exciting sports games and activities — all in one high-energy indoor arena. Each 90-minute session gives you the freedom to play, compete and explore at your own pace.",image:IMG.games,sections:[
+    {title:"No screens. No limits. Just play.",body:"Whether you're scoring goals, testing your skills or simply burning off energy, there's something for everyone. The Big Barn is designed for families, friends and groups."},
+    {title:"A place for every kind of group",items:["Families and all ages — ideal for weekend and after-school entertainment","Sports fans — interactive sports experiences and watch parties","Corporate teams — team-building and private events","Local sports teams — outreach, sponsorships and co-branded events","Youth groups and schools — field trips and educational outings","Birthday parties and event hosts — an exciting, themed venue"]},
+    {title:"A stadium-like experience without the stadium",body:"Enjoy weather-proof entertainment with year-round activities, interactive fan zones, themed zones for sports including rugby, hockey, basketball, football and bowls, plus space for parties, celebrations and community events."}
+  ]},
+  "the-community-sports-barn": {eyebrow:"THE COMMUNITY SPORTS BARN",title:"Train smarter. Play anytime.",intro:"A fully astro-turfed indoor space designed for training, coaching and group sessions — whatever the weather. A flexible, bookable venue for clubs, teams, schools and coaches.",image:IMG.archery,sections:[
+    {title:"Your space to train and develop",body:"Run structured sessions, skills training or private hire on your schedule. Activities include football, cricket, hockey, archery and more."},
+    {title:"More ways to get involved",body:"For social experiences, the space also hosts pickleball sessions and high-energy weekend Nerf parties."},
+    {title:"Reliable. Flexible. Always ready.",body:"Talk to the team about training slots, coaching, group bookings and party experiences."}
+  ]},
+  "the-event-field": {eyebrow:"THE EVENT FIELD / LIVE",title:"Something different every time.",intro:"The Event Field brings The Sports Barn outdoors with a rotating calendar of exciting events, pop-ups and seasonal attractions.",image:IMG.field,sections:[
+    {title:"What's coming up",items:["Inflatable Sports Park — a full week of giant games and activities","World Cup Fan Park — test your skills and celebrate the game","Pop-up events — new experiences announced throughout the summer"]},
+    {title:"Limited-time experiences",body:"Each event runs for a limited time. Event dates are not listed here; use the ROLLER booking page to check current dates and availability."}
+  ]},
+  "longhorn-lanes": {eyebrow:"LONGHORN LANES / COMING SOON",title:"Play. Socialise. Stay longer.",intro:"A new outdoor social destination for friends, families and groups — bringing games, good food and a relaxed atmosphere together.",image:IMG.lanes,sections:[
+    {title:"More than just game lanes",body:"The planned destination includes multiple game lanes, pétanque, cornhole, skittles, pickleball, Padbol, food and drink, and a day-to-evening social experience."},
+    {title:"Opening after the summer",body:"Longhorn Lanes is listed as coming soon. Register your interest with the Sports Barn team for updates."}
+  ]},
+
   "pickleball-club": {eyebrow:"COMMUNITY / CLUBS",title:"Find your people. Find your game.",intro:"Fun, fast and easy to learn — pickleball brings people together. Whether you're picking up a paddle for the first time or looking for regular games, you'll feel at home straight away.",image:IMG.pickle,sections:[
     {title:"Simple. Social. Addictive.",body:"Pickleball combines elements of tennis, badminton and table tennis. It's quick to learn, fun to play and perfect for all ages and abilities."},
     {title:"Something for everyone",body:"Choose the way you want to play.",items:["Beginner sessions — learn the basics and build confidence","Social play — turn up, mix in and enjoy games","Club sessions — regular players and friendly competition","Private court hire — play your way with friends"]},
