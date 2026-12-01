@@ -101,6 +101,19 @@ try {
         $stmt=db()->prepare('INSERT INTO gallery_images(image_path,alt_text,sort_order) VALUES(?,?,0)');
         $stmt->execute([$path,$alt]); respond(['uploaded'=>true,'path'=>$path,'id'=>(int)db()->lastInsertId()]);
     }
+    if ($method==='POST' && $action==='gallery-delete') {
+        require_admin(); require_csrf(); $data=body(); $id=(int)($data['id'] ?? 0);
+        if ($id<1) respond(['error'=>'Image not found.'],400);
+        $stmt=db()->prepare('SELECT image_path FROM gallery_images WHERE id=? LIMIT 1'); $stmt->execute([$id]); $image=$stmt->fetch();
+        if (!$image) respond(['error'=>'Image not found.'],404);
+        $prefix=rtrim((string)$config['upload_url'],'/').'/'; $path=(string)$image['image_path'];
+        if (str_starts_with($path,$prefix)) {
+            $file=rtrim($config['upload_dir'],'/').'/'.basename($path);
+            if (is_file($file)) @unlink($file);
+        }
+        db()->prepare('DELETE FROM gallery_images WHERE id=?')->execute([$id]);
+        respond(['deleted'=>true]);
+    }
     respond(['error'=>'Endpoint not found.'],404);
 } catch (Throwable $e) {
     error_log('Sports Barn CMS error: '.$e->getMessage());
