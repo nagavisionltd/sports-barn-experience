@@ -5,7 +5,7 @@ import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
 gsap.registerPlugin(ScrollTrigger);
-const sitePath=(path:string)=>`${import.meta.env.BASE_URL.replace(/\\/$/,"")}${path}`;
+const sitePath=(path:string)=>`${import.meta.env.BASE_URL.replace(/\/$/,"")}${path}`;
 
 const BOOK = "https://ecom.roller.app/thesportsbarn/booknow/en/products";
 const DETAIL_BOOKING:Record<string,string>={"the-big-barn":"https://ecom.roller.app/thesportsbarn/booknow/en/product/1290035","the-community-sports-barn":"https://ecom.roller.app/thesportsbarn/booknow/en/product/1315864","star-command-nerf-experience":"https://ecom.roller.app/thesportsbarn/booknow/en/product/1290109"};
