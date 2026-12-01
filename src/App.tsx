@@ -6,7 +6,7 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 
 gsap.registerPlugin(ScrollTrigger);
 
-const BOOK = "https://ecom.roller.app/";
+const BOOK = "https://ecom.roller.app/thesportsbarn/booknow/en/products";
 const PHONE = "tel:07824514818";
 const EMAIL = "mailto:contact@sports-barn.co.uk";
 const IMG = {
