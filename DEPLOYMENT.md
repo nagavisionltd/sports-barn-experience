@@ -40,7 +40,7 @@ The production frontend is generated in `dist/`. The PHP API in `public/api/` is
 ## Booking and content notes
 - Booking links must point to the verified ROLLER destination. ROLLER remains the source of truth for live availability, checkout and payments.
 - Longhorn Lanes and Padbol Club must remain labelled as coming soon until the client confirms launch.
-- Party package details currently shown on the live website are £449 Ultimate (up to 30), £699 Champions (up to 40) and £999 Elite (up to 50). Reconfirm with the client immediately before launch.
+- The live Sports Barn Parties page currently lists Ultimate as POA (from 10 children), Champions as POA and Elite as N/A. Package descriptions and the ROLLER product destinations are retained, but do not publish a guessed price. Confirm current package pricing and Ultimate capacity with the client immediately before launch.
 - Do not publish event dates until supplied and confirmed by the Sports Barn team.
 - Current public imagery is referenced from the existing Sports Barn WordPress media library. For production, copy approved originals into the new site's own `public/uploads` folder so the new site is not dependent on the old WordPress host.
 
