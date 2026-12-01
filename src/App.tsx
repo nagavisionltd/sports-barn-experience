@@ -39,6 +39,8 @@ const venues = [
 
 const activities = [
   {title:"Pickleball Club",slug:"pickleball-club",image:IMG.pickle,category:"COMMUNITY",copy:"Beginner sessions, social play, club sessions and private court hire. A welcoming place to learn the game and find your people."},
+  {title:"Pickleball Courts",slug:"pickleball-courts",image:IMG.pickle,category:"HIRE",copy:"Private court hire for friends, groups and players who want to book their own game."},
+  {title:"The Big Barn Hire",slug:"the-big-barn",image:IMG.games,category:"HIRE",copy:"Hire the Big Barn for private events, celebrations, community events and group experiences."},
   {title:"Darts Academy",slug:"darts-academy",image:IMG.games,category:"LEARN",copy:"Develop your aim, build consistency and enjoy a social game. Membership and pay-as-you-play options are available."},
   {title:"Padbol Club",slug:"padbol-club",image:IMG.padbol,category:"PLAY",copy:"A fast, social mix of football and court sport. The club is coming soon." ,soon:true},
   {title:"Enclosed Pitches",slug:"enclosed-pitches",image:IMG.football,category:"HIRE",copy:"Book an enclosed space for a kickabout, team training or a session with friends."},
@@ -71,6 +73,7 @@ const pageCopy: Record<string,{eyebrow:string;title:string;intro:string;image:st
     {title:"Opening after the summer",body:"Longhorn Lanes is listed as coming soon. Register your interest with the Sports Barn team for updates."}
   ]},
 
+  "pickleball-courts": {eyebrow:"HIRE / PICKLEBALL",title:"Your court. Your game.",intro:"Book a private pickleball court and enjoy the game with friends, family or your group. For club sessions and membership, explore the Pickleball Club.",image:IMG.pickle,sections:[{title:"Private court hire",body:"The Sports Barn lists private court hire as one of its pickleball session options. Check the ROLLER booking page for current availability and pricing."},{title:"Play more together",body:"New to the game? The Pickleball Club also offers beginner sessions, social play and organised club sessions."}]},
   "pickleball-club": {eyebrow:"COMMUNITY / CLUBS",title:"Find your people. Find your game.",intro:"Fun, fast and easy to learn — pickleball brings people together. Whether you're picking up a paddle for the first time or looking for regular games, you'll feel at home straight away.",image:IMG.pickle,sections:[
     {title:"Simple. Social. Addictive.",body:"Pickleball combines elements of tennis, badminton and table tennis. It's quick to learn, fun to play and perfect for all ages and abilities."},
     {title:"Something for everyone",body:"Choose the way you want to play.",items:["Beginner sessions — learn the basics and build confidence","Social play — turn up, mix in and enjoy games","Club sessions — regular players and friendly competition","Private court hire — play your way with friends"]},
