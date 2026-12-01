@@ -53,7 +53,7 @@ const activities = [
   {title:"Coaching & Development",slug:"coaching-development",image:IMG.archery,category:"LEARN",copy:"Flexible space for coaching, training and group development across a range of sports."}
 ];
 
-const pageCopy: Record<string,{eyebrow:string;title:string;intro:string;image:string;sections:{title:string;body:string;items?:string[];bookingUrl?:string}[];cta?:string}> = {
+const pageCopy: Record<string,{eyebrow:string;title:string;intro:string;image:string;sections:{title:string;body?:string;items?:string[];bookingUrl?:string}[];cta?:string}> = {
   "the-big-barn": {eyebrow:"THE SPORTS BARN / THE BIG BARN",title:"90 minutes. Unlimited play. Maximum fun.",intro:"Step into The Sports Barn and experience over 25 exciting sports games and activities — all in one high-energy indoor arena. Each 90-minute session gives you the freedom to play, compete and explore at your own pace.",image:IMG.games,sections:[
     {title:"No screens. No limits. Just play.",body:"Whether you're scoring goals, testing your skills or simply burning off energy, there's something for everyone. The Big Barn is designed for families, friends and groups."},
     {title:"A place for every kind of group",items:["Families and all ages — ideal for weekend and after-school entertainment","Sports fans — interactive sports experiences and watch parties","Corporate teams — team-building and private events","Local sports teams — outreach, sponsorships and co-branded events","Youth groups and schools — field trips and educational outings","Birthday parties and event hosts — an exciting, themed venue"]},
