@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import { useEffect, useMemo, useState } from "react";
 import { ArrowRight, ArrowUpRight, Menu, X, Phone, Mail, MapPin, CalendarDays, Clock3, Users, ChevronDown } from "lucide-react";
 import { gsap } from "gsap";
@@ -88,7 +89,7 @@ const pageCopy: Record<string,{eyebrow:string;title:string;intro:string;image:st
 
 function slugify(s:string){return s.toLowerCase().replace(/&/g,"").replace(/[^a-z0-9]+/g,"-").replace(/(^-|-$)/g,"");}
 function go(path:string){window.location.href=path.startsWith("/")?path:"/"+path+"/";}
-function Button({children,href=BOOK,light=false}:{children:React.ReactNode;href?:string;light?:boolean}){return <a className={"button "+(light?"button-light":"")} href={href}>{children}<ArrowUpRight size={17}/></a>}
+function Button({children,href=BOOK,light=false}:{children:ReactNode;href?:string;light?:boolean}){return <a className={"button "+(light?"button-light":"")} href={href}>{children}<ArrowUpRight size={17}/></a>}
 
 function Header(){const [open,setOpen]=useState(false);return <header className="site-header"><a className="brand" href="/"><span className="brand-mark">SB</span><span className="brand-name">SPORTS<span>BARN</span></span></a><button className="mobile-toggle" onClick={()=>setOpen(!open)} aria-label="Toggle navigation">{open?<X/>:<Menu/>}</button><nav className={open?"nav nav-open":"nav"}>{categories.map(c=><a key={c.slug} href={"/"+c.slug+"/"} onClick={()=>setOpen(false)}>{c.name}</a>)}<a className="nav-book" href={BOOK}>BOOK NOW <ArrowUpRight size={15}/></a></nav></header>}
 
