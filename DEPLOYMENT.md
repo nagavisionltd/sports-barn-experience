@@ -20,7 +20,7 @@ npm run preview
 The production frontend is generated in `dist/`. The PHP API in `public/api/` is copied into `dist/api/` by Vite.
 
 ## 123-reg cPanel deployment
-1. Confirm the hosting package supports PHP 8+, MySQL/MariaDB, HTTPS and PHP file uploads.
+1. Confirm the hosting package supports PHP 8.1+, MySQL/MariaDB, HTTPS and PHP file uploads.
 2. Create a MySQL database and a dedicated database user in cPanel. Grant that user privileges on the new database only.
 3. Import `server/schema.sql` into the database using phpMyAdmin.
 4. Copy `server/config.example.php` to `sportsbarn-config.php` one directory above `public_html`. Set the database host, database name, database user and password. Set `upload_dir` to the absolute path to `public_html/uploads`.
